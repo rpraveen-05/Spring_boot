@@ -1,0 +1,84 @@
+response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		out.print("hello world");
+		
+//		response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		
+//		String s=request.getParameter("name");
+//		out.print(s+"<br>");
+//		String a=request.getParameter("id");
+//		out.print(a+"<br>");
+//		String b=request.getParameter("dep");
+//		out.print(b+"<br>");
+		
+//		response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		
+//		String s=request.getParameter("us");
+//		String a=request.getParameter("ps");
+//		if(s.equals("aj") && a.equals("123"))
+//		{
+//			out.print("Login success");
+//		}
+//		else
+//		{
+//			out.print("failed");
+//		}
+		
+//		response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		
+//		String s=request.getParameter("a");
+//		String a1=request.getParameter("b");
+//	
+//		
+//		
+//		int a =Integer.parseInt(s);
+//		
+//		int b =Integer.parseInt(a1);
+//		 
+//		int c = a+b;
+//		
+//		out.print(c);
+//		out.print(a-b+"<br>");
+//		out.print(a*b+"<br>");
+//		out.print(a/b+"<br>");
+		
+		response.setContentType("text/html");
+		PrintWriter out=response.getWriter();
+		
+//		try {
+//			Connection con=DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:xe","praveen","12345");
+//			PreparedStatement ps=con.prepareStatement("insert into emp1 values(?,?,?,?)");
+//			ps.setInt(1,10);
+//			ps.setString(2, "guru");
+//			ps.setInt(3, 12000);
+//			ps.setString(4, "IT");
+//			ps.execute();
+//			out.print("sucess");
+//		} catch (SQLException e) {
+//			
+//			e.printStackTrace();
+//		}	
+		
+//		String a=request.getParameter("a");
+//		String b=request.getParameter("b");
+//		String c=request.getParameter("c");
+//		String d=request.getParameter("d");
+//		out.print(a+"<br>");
+//		out.print(b+"<br>");
+//		out.print(c+"<br>");
+//		out.print(d+"<br>");
+		
+		String a=request.getParameter("a");
+		int s =Integer.parseInt(a);
+		
+		int b = s/2;
+		
+		if(b==0) {
+			out.print("even");
+		}
+		else {
+			out.print("odd");
+		}
