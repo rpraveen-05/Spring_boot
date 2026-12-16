@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body> 
+ <!--    <h1>
+          <form action="Fist">
+            name : <input type="text" name="name"><br>
+            ID : <input type="text" name="id"><br>
+            dep : <input type="text" name="dep"><br>
+             <button>sumit</button>
+          </form>
+    </h1> -->
+    
+    		
+    <!-- 		<h2>
+    		<form action="Fist">
+
+        USER NAME : <input type="text" name="us"><br>
+        Password : <input type="password" name="ps"><br>
+
+        <button>sumit</button>
+		</form>
+      </h2> -->
+      
+      
+      
+    <!--   <h3>
+        <form action="Fist">
+
+          a : <input type="number" name="a">
+
+          b : <input type="number" name="b">
+
+          <button>sumit</button>
+
+
+        </form>
+
+      </h3>--> 
+      
+      
+     <!--  <form action="Fist">
+            E_NAME : <input type="text" name="a"><br>
+            E_ID : <input type="text" name="b"><br>
+            E_SALARY : <input type="text" name="c"><br>
+            E_DEP : <input type="text" name="d"><br>
+
+            <button>sumit</button>
+        </form>  -->
+        
+        
+         <form action="Fist">
+
+        A : <input type="number" name="a">
+
+        <button>Sumit</button>
+
+      </form>
+         
+    		
+    
+    
+
+
+</body>
+</html>
