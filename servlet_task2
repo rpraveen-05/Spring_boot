@@ -1,0 +1,74 @@
+response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		
+//		String s=request.getParameter("a");
+//		
+//		int a = Integer.parseInt(s);
+//		
+//		int f=1;
+//		
+//		for(int i=1;i<=a;i++) {
+//			
+//			f*=i;
+//		}
+//		out.print(f);
+		
+		
+//		response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		
+//		String s=request.getParameter("a");
+//		String s1=request.getParameter("b");
+//		String s2=request.getParameter("c");
+//		
+//		int a=Integer.parseInt(s);
+//		int b=Integer.parseInt(s1);
+//		int c=Integer.parseInt(s2);
+//		
+//		int d=a+b+c;
+//		 int e =d/3;
+//		 
+//		 if(e>=90) 
+//		 {
+//			 out.print("A+");
+//		 }
+//		 
+//		 else if(e>=80 || e>=70)
+//		 {
+//			 out.print("B+");
+//		 }
+//		 
+//		 else if(e>=60 || e>=50)
+//		 {
+//			 out.print("C+");
+//		 }
+//		 
+//		 else {
+//			 out.print("your fail");
+//		 }
+		
+		
+//		response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		Format d=new SimpleDateFormat("dd.MM.YYYY.hh.mm.s");
+//		Date a=new Date();
+//		String s=d.format(a);
+//		out.print(s);
+		
+		
+		response.setContentType("text/html");
+		PrintWriter out=response.getWriter();
+		
+		String s=request.getParameter("a");
+		
+		int a=Integer.parseInt(s);
+		
+		int b=0;
+		while(a>0)
+		{
+			int c =a%10;
+			b=b*10+c;
+			a=a/10;
+		}
+		
+		out.print(b);
