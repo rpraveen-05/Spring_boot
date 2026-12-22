@@ -1,0 +1,89 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+        
+
+
+ <%
+//	out.print("hello jsp");
+ 
+/* String s=request.getParameter("a");
+ String s1=request.getParameter("b");
+ String s2=request.getParameter("c");
+ String s3=request.getParameter("d");
+ 
+ //int a=Integer.parseInt(s1);
+ //int b=Integer.parseInt(s1);
+ //int c=Integer.parseInt(s2);
+ //int d=Integer.parseInt(s3);
+ 
+ out.print("Name : "+"<br><br>"+s);
+ out.print("Age : "+"<br><br>"+a);
+ out.print("Dep : "+"<br><br>"+s2);
+ out.print("Collage : "+"<br><br>"+s3); 
+ */
+ 
+ 
+ /* String s=request.getParameter("a");
+ String s1=request.getParameter("b");
+ 
+ int a=Integer.parseInt(s);
+ int b=Integer.parseInt(s1);
+ 
+ int c=a+b;
+ 
+ out.print(c);
+ */
+ 
+	/* String s=request.getParameter("a");
+	 
+	 int a=Integer.parseInt(s);
+	 
+	 int d=a%2;
+	 
+	 if(d==0)
+	 {
+		 out.print("Even");
+	 }
+	 else{
+		 out.print("ODD");
+	 }
+ */
+ 
+ String s=request.getParameter("a");
+ String s1=request.getParameter("b");
+ String s2=request.getParameter("c");
+ 
+ int a=Integer.parseInt(s);
+ int b=Integer.parseInt(s1);
+ int c=Integer.parseInt(s2);
+ 
+ if(a>b && a>c)
+ {
+	 out.print("A is High");
+ }
+ 
+ else if(b>a && b>c)
+ {
+	 out.print("B is high");
+ }
+ 
+ else{
+	 out.print("C is high");
+ }
+ 
+ 
+ 
+ 
+ 
+	
+%>
+
+</body>
+</html>
