@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+<style>
+        .q{
+            height: 40vh;
+            background-color: bisque;
+            text-align: center;
+            padding: 80px 100px;
+            border: 20px;
+            border-radius: 30px ;
+            margin: 130px 480px;
+        }
+    </style>
+</head>
+<body> 
+
+
+<form action="Frist.jsp">
+
+        A : <input type="text" name="a"><br><br>
+        
+        B : <input type="text" name="b"><br><br>
+        
+        C : <input type="text" name="c"><br><br>
+
+        <button>sumbit</button>
+
+    </form> --> 
+         
+    		<form action="Frist.jsp">
+    <div class="q">
+        <h1 style="font-size: 30px;">Login Form</h1> <br><br>
+       <h3>Create User_Name : <input type="text" name="name" placeholder="Name" required style="height: 20px;"></h3><br><br>
+        <h3>Create Password : <input type="password" required  name="password" placeholder="Password" style="height: 20px;""></h3><br><br>
+        <input type="submit" style="width: 100px; height: 30px;"> <br>
+    </div>
+    </form>
+    
+    
+
+
+</body>
+</html>
