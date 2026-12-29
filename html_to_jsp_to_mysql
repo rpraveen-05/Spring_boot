@@ -1,0 +1,70 @@
+String s = request.getParameter("name");
+String s1 = request.getParameter("password");
+
+String url = "jdbc:mysql://localhost/login";
+String user = "root";
+String pass = "praveen2005@##@";
+
+try {
+
+    Connection con = DriverManager.getConnection(url, user, pass);
+
+    String sql = "SELECT * FROM login_details WHERE user_name=? AND passwords=?";
+
+    PreparedStatement ps = con.prepareStatement(sql);
+
+    ps.setString(1, s);
+    ps.setString(2, s1);
+
+    ResultSet rs = ps.executeQuery();
+
+    if (rs.next()) {
+        out.print("Login Success");
+    } else {
+        out.print("Login Failed");
+    }
+
+    rs.close();
+    ps.close();
+    con.close();
+
+} catch (Exception e) {
+    out.print(e);
+}*/
+
+
+String s = request.getParameter("name");
+String s1 = request.getParameter("password");
+
+try {
+
+    Connection con = DriverManager.getConnection(
+        "jdbc:mysql://localhost:3306/login",
+        "root",
+        "praveen2005@##@"
+    );
+
+    String sql = "INSERT INTO login_details (user_name, passwords) VALUES (?, ?)";
+
+    PreparedStatement ps = con.prepareStatement(sql);
+
+    ps.setString(1, s);
+    ps.setString(2, s1);
+
+    ps.executeUpdate();
+
+    out.print("Registration Success");
+
+   // ps.close();
+   // con.close();
+
+} catch (java.sql.SQLIntegrityConstraintViolationException e) {
+
+    out.print("Username Already Exists!");
+
+} catch (Exception e) {
+
+    out.print("Error: " + e.getMessage());
+
+}
+ 
