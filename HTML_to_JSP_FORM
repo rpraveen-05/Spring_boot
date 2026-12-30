@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+		
+		<form action="New_Task.jsp">
+           
+               	Name: <input type="text" name="name"> <br><br>
+                 Collage : <input type="text" name="Collage"> <br><br>
+                 Email : <input type="email" name="email"> <br><br>
+                 Phone : <input type="number" name="number"> <br><br>
+                 City : <input type="text" name="City"> <br><br>
+                 Gender : <input type="radio" name="Gender" value="female"> Female <input type="radio" name="Gender" value="male"> Male<br><br>
+            		<button>sumit</button>
+          </form>
+		
+
+</body>
+</html>
+
+
+// JSP FILE
+
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<%
+		String s=request.getParameter("name");
+		String s1=request.getParameter("Collage");
+		String s2=request.getParameter("email");
+		String s3=request.getParameter("number");
+		String s4=request.getParameter("City");
+		String s5=request.getParameter("Gender");
+		
+		out.print("Name : "+s+"<br>");
+		out.print("Collage : "+s1+"<br>");
+		out.print("Email : "+s2+"<br>");
+		out.print("Number : "+s3+"<br>");
+		out.print("City : "+s4+"<br>");
+		out.print("gender : "+s5+"<br>");
+			
+
+
+
+
+%>
+
+</body>
+</html>
